@@ -1,20 +1,22 @@
-# GJ VASTRA storefront (static release)
+# GJ VASTRA website + admin foundation
 
-This is a static HTML/CSS/JavaScript site. No Next.js build or npm install is needed.
+A **Next.js website**, not a mobile app. Includes responsive customer storefront, 9 sample products, filters, local wishlist, style finder, product detail pop-up, and a deliberately disabled admin route.
 
-## Before publishing
-1. Open `index.html`. Search for `whatsapp: ""` and insert your business WhatsApp number in international digits (example format: `614xxxxxxxx`).
-2. Replace the nine **sample** products, descriptions, prices and artwork with your real catalogue. Products are in `const products = [` near the bottom of `index.html`. To use photos, set each product `image` to an uploaded path such as `/images/my-saree.jpg`.
-3. Replace the sample reel captions and schedule. Confirm all delivery, fabric, authenticity and availability claims.
-4. Review privacy and consumer-law requirements before collecting customer data or accepting payments.
+## Start locally
+1. Install Node.js LTS.
+2. Extract ZIP and open the folder in VS Code.
+3. Run `npm install`, then `npm run dev`.
+4. Open `http://localhost:3000`.
+5. Run `npm run build` before deploying.
 
-## Deploy to existing Vercel project
-Back up the current repository. Replace the root `index.html`, add `vercel.json`, and commit/push to the branch connected to Vercel. Set Framework Preset to `Other`, Root Directory to repository root, and leave Build Command empty for this static version. Do not copy these files into a Next.js `app/` folder.
+## Vercel deployment
+Create a new **preview project** from a new branch/repository so your existing live website is not overwritten. Import as Next.js, use repository root, deploy. Only connect your domain after checking the preview. Confirm hosting terms permit commercial use.
 
-## Deliberately excluded
-- Fake Face ID/customer login and browser-stored customer profiles
-- Public owner settings (any visitor could edit their own local copy)
-- Claims that a local reminder sends notifications
-- Checkout/payment processing
+## Change products
+Edit `lib/products.js`. Prices, descriptions, stock and imagery are **sample content**. The gradient artwork is a placeholder; replace with genuine licensed product photos before selling.
 
-Wishlist and Style Finder are client-side only. Custom reels and owner-managed products require a secure backend. No AI API is connected yet.
+## Admin
+`/admin` is an **inactive placeholder**. There is no admin authentication, database, inventory mutation, payment checkout or AI API in this version. Never put a client-side admin password into a public site. The next production step is Supabase Auth with server-side authorisation, database row-level security, and secure storage uploads.
+
+## Visual source
+Visual in this file was generated with Microsoft Copilot.
