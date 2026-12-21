@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#7A1033">
+  <meta name="description" content="Explore GJ VASTRA curated sarees, kurtis, blouses and festive wear in Melbourne. Browse the preview collection and enquire about availability.">
+    <meta name="theme-color" content="#7A1033">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="GJ VASTRA">
@@ -1821,9 +1822,7 @@
       </a>
 
       <div class="header-actions">
-        <button class="auth-chip-btn" id="headerAuthBtn" onclick="openCustomerAccountSheet()">
-          Sign In
-        </button>
+        
 
         <button class="glass-icon-btn" id="themeToggleBtn" onclick="toggleTheme()" aria-label="Switch Evening or Daylight View" title="Switch Daylight / Evening View">
           <svg id="themeIconSvg" viewBox="0 0 24 24">
@@ -1838,12 +1837,7 @@
           <span id="headerSavedBadge" class="badge-count empty">0</span>
         </button>
 
-        <button class="glass-icon-btn" id="gearMenuBtn" onclick="handleGearButtonClick()" aria-label="Account & Store Settings" title="Account & Store Settings">
-          <svg viewBox="0 0 24 24">
-            <circle cx="12" cy="12" r="3"/>
-            <path stroke-linecap="round" stroke-linejoin="round" d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/>
-          </svg>
-        </button>
+        
       </div>
     </header>
 
@@ -1891,21 +1885,17 @@
           </div>
           <span>Trunk Show</span>
         </button>
-        <button class="quick-tile" onclick="openCustomerAccountSheet()">
-          <div class="quick-tile-icon">
-            <svg viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-          </div>
-          <span>Member ID</span>
-        </button>
+        
       </section>
 
       <section id="new" class="section">
+          <p class="catalog-notice">Preview catalogue: product details, prices and availability must be confirmed before accepting orders.</p>
         <div class="section-head">
           <div>
             <p class="eyebrow">CURATED ATELIER</p>
             <h2>The Collection</h2>
           </div>
-          <span class="count-caption" id="catalogCountLabel">9 Pieces</span>
+          <span class="count-caption" id="catalogCountLabel">9 Sample Pieces</span>
         </div>
 
         <div class="search-filter-row">
@@ -1941,7 +1931,7 @@
       <section id="live" class="live-card-section">
         <div class="live-pill-badge">
           <span class="live-dot"></span>
-          <span>LIVE TRUNK SHOW</span>
+          <span>UPCOMING TRUNK SHOW</span>
         </div>
         <h2>GJ VASTRA Live Stall</h2>
         <p>Limited heirloom weaves • Live drape previews • Personal styling</p>
@@ -1949,13 +1939,13 @@
         <div class="live-schedule-box">
           <div class="live-schedule-info">
             <small>NEXT SESSION</small>
-            <b id="liveScheduleDisplay">Saturday · 7:00 PM AEDT</b>
+            <b id="liveScheduleDisplay">Schedule to be announced</b>
           </div>
           <span style="font-family:'Cormorant Garamond',serif;font-size:22px;color:#F6D896;">✦</span>
         </div>
 
         <div class="live-actions">
-          <button class="live-btn-gold" id="remindBtn" onclick="toggleLiveReminder()">Remind Me</button>
+          <button class="live-btn-gold" id="remindBtn" onclick="toggleLiveReminder()">Save Reminder Preference</button>
           <button class="live-btn-outline" onclick="openContactWhatsApp()">Book Appointment</button>
         </div>
       </section>
@@ -1968,14 +1958,14 @@
             <div class="atelier-num">01</div>
             <div>
               <b>Authentic Handloom Weaves</b>
-              <span>Sourced directly from heritage looms with rich zari craftsmanship.</span>
+              <span>Discover traditional weaves and distinctive zari-inspired craftsmanship.</span>
             </div>
           </div>
           <div class="atelier-item">
             <div class="atelier-num">02</div>
             <div>
               <b>Melbourne &amp; Australia Dispatch</b>
-              <span>Local pickup and tracked shipping across Victoria and Australia.</span>
+              <span>Ask us about available pickup and delivery options before ordering.</span>
             </div>
           </div>
           <div class="atelier-item">
@@ -2000,9 +1990,7 @@
               </div>
             </div>
             <div class="reels-top-actions">
-              <button class="reel-add-glass-btn" onclick="openReelSettingsFocus()">
-                <span>+ Add Reel</span>
-              </button>
+              
               <button class="reel-ctrl-btn" id="reelsGlobalMuteBtn" onclick="toggleReelsGlobalMute()" aria-label="Mute or Unmute Reels" title="Mute / Unmute">🔇</button>
             </div>
           </div>
@@ -2076,7 +2064,7 @@
 
         <div class="action-stack">
           <button class="whatsapp-btn" id="detailWhatsappBtn">
-            <span>Inquire / Order on WhatsApp</span>
+            <span>Enquire on WhatsApp</span>
           </button>
           <button class="secondary-btn" id="detailSaveBtn">
             ♡ Save to Wishlist
@@ -2105,186 +2093,13 @@
       </div>
     </div>
 
-    <div id="customerAccountModal" class="modal hidden" onclick="closeModalOnBackdrop(event, 'customerAccountModal')">
-      <div class="sheet">
-        <div class="sheet-handle"></div>
-        <button class="close" onclick="closeModal('customerAccountModal')" aria-label="Close">×</button>
-        <p class="eyebrow">GJ VASTRA MEMBER</p>
-        <h2 id="customerModalTitle">Customer Sign In</h2>
-
-        <div id="customerSignInView" style="margin-top:14px;">
-          <p style="font-size:12.5px;color:var(--text-secondary);margin-top:0;">
-            Sign in with your customer details or quick Face ID / Passkey to save your profile, alerts, and preferences.
-          </p>
-
-          <div class="form-group">
-            <label for="custNameInput">Full Name *</label>
-            <input id="custNameInput" type="text" placeholder="e.g. Ananya Patel">
-          </div>
-
-          <div class="form-group">
-            <label for="custEmailInput">Email ID *</label>
-            <input id="custEmailInput" type="text" inputmode="email" placeholder="e.g. ananya@example.com">
-          </div>
-
-          <div class="form-group">
-            <label for="custPhoneInput">Mobile / WhatsApp (Required) *</label>
-            <input id="custPhoneInput" type="tel" placeholder="e.g. 0412 345 678">
-          </div>
-
-          <div class="form-group">
-            <label for="custSuburbInput">Suburb &amp; Postcode *</label>
-            <input id="custSuburbInput" type="text" placeholder="e.g. Clyde North VIC 3978">
-          </div>
-
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border:1px solid var(--border-hairline);border-radius:16px;background:var(--bg-card);margin:14px 0;">
-            <div>
-              <strong style="font-size:13px;display:block;">Trunk Show &amp; New Arrival Notifications</strong>
-              <span style="font-size:11.5px;color:var(--text-muted);">Get notified about live stalls &amp; festive drops</span>
-            </div>
-            <input id="custSignInNotifToggle" type="checkbox" checked style="width:20px;height:20px;accent-color:var(--brand-burgundy);cursor:pointer;">
-          </div>
-
-          <div class="action-stack">
-            <button type="button" class="primary-btn" style="width:100%;justify-content:center;" onclick="submitCustomerSignIn()">
-              Sign In to GJ VASTRA
-            </button>
-            <button type="button" class="secondary-btn" onclick="signInWithFaceId()">
-              Face ID / Passkey Quick Sign In
-            </button>
-          </div>
-        </div>
-
-        <div id="customerProfileView" class="hidden" style="margin-top:14px;">
-          <div style="padding:14px;border:1px solid var(--border-hairline);border-radius:18px;background:var(--bg-card);margin-bottom:14px;">
-            <span style="font-size:10px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--brand-gold);display:block;">SIGNED IN CUSTOMER</span>
-            <strong id="profileDisplayName" style="font-family:'Cormorant Garamond',serif;font-size:24px;display:block;margin-top:2px;">Customer</strong>
-            <span id="profileAuthMethod" style="font-size:11.5px;color:var(--text-muted);">Email Account</span>
-          </div>
-
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px;border:1px solid var(--border-hairline);border-radius:16px;background:var(--bg-card);margin-bottom:14px;">
-            <div>
-              <strong style="font-size:13px;display:block;">Push &amp; Trunk Show Notifications</strong>
-              <span id="profileNotifStatusText" style="font-size:11.5px;color:var(--text-muted);">Enabled for new arrivals &amp; live stalls</span>
-            </div>
-            <input id="profileNotifToggle" type="checkbox" onchange="toggleCustomerNotifications(this.checked)" style="width:22px;height:22px;accent-color:var(--brand-burgundy);cursor:pointer;">
-          </div>
-
-          <div class="form-group">
-            <label for="profileEditName">Full Name *</label>
-            <input id="profileEditName" type="text" placeholder="Your full name">
-          </div>
-
-          <div class="form-group">
-            <label for="profileEditEmail">Email ID *</label>
-            <input id="profileEditEmail" type="text" inputmode="email" placeholder="you@example.com">
-          </div>
-
-          <div class="form-group">
-            <label for="profileEditPhone">Mobile / WhatsApp *</label>
-            <input id="profileEditPhone" type="tel" placeholder="04xx xxx xxx">
-          </div>
-
-          <div class="form-group">
-            <label for="profileEditSuburb">Suburb &amp; Postcode *</label>
-            <input id="profileEditSuburb" type="text" placeholder="Suburb, State & Postcode">
-          </div>
-
-          <div class="action-stack">
-            <button type="button" class="primary-btn" style="width:100%;justify-content:center;" onclick="saveCustomerProfileDetails()">
-              Save Customer Info
-            </button>
-            <button type="button" class="secondary-btn" style="border-color:rgba(122,16,51,0.35);color:var(--brand-burgundy);" onclick="signOutCustomer()">
-              Sign Out
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div id="settingsModal" class="modal hidden" onclick="closeModalOnBackdrop(event, 'settingsModal')">
-      <div class="sheet">
-        <div class="sheet-handle"></div>
-        <button class="close" onclick="closeModal('settingsModal')" aria-label="Close">×</button>
-        <p class="eyebrow">STORE OWNER SETTINGS</p>
-        <h2>Configure GJ VASTRA</h2>
-        <p style="font-size:12.5px;color:var(--text-secondary);margin-top:6px;">
-          Customize your WhatsApp Business number, Next Live Stall schedule, brand logo, and Lookbook Reels.
-        </p>
-
-        <div class="form-group">
-          <label>App Emblem &amp; Home Screen Icon</label>
-          <div class="logo-preview-row">
-            <div class="logo-preview-box">
-              <img id="settingsLogoPreview" src="" alt="GJ VASTRA Icon Preview">
-            </div>
-            <div style="flex:1;">
-              <label class="file-upload-btn" for="logoFileInput">Upload Custom Logo Photo</label>
-              <input id="logoFileInput" type="file" accept="image/*" style="display:none;" onchange="handleLogoUpload(event)">
-              <button type="button" onclick="resetToDefaultLogo()" style="border:0;background:none;color:var(--brand-burgundy);font-size:11px;font-weight:700;margin-left:8px;cursor:pointer;">Reset Emblem</button>
-              <div class="hint-text">Auto-crops inner 86% to trim corner watermarks cleanly.</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label for="ownerPhoneInput">Australian WhatsApp Number (Country Code, no +)</label>
-          <input id="ownerPhoneInput" type="tel" placeholder="e.g. 61412345678">
-          <div class="hint-text">For Australia (04xx xxx xxx), enter <strong>614xxxxxxxx</strong>.</div>
-        </div>
-
-        <div class="form-group">
-          <label for="liveScheduleInput">Next Live Stall Date &amp; Time</label>
-          <input id="liveScheduleInput" type="text" placeholder="e.g. Saturday · 7:00 PM AEDT">
-        </div>
-
-        <button class="next" onclick="saveStoreSettings()">Save Store Settings</button>
-
-        <div id="manageReelsSection" style="margin-top:26px;padding-top:20px;border-top:1px solid var(--border-hairline);">
-          <p class="eyebrow">SHOPPABLE VIDEO STORIES</p>
-          <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;margin:2px 0 8px;">Manage Lookbook Reels</h3>
-
-          <div class="form-group" style="margin-top:0;">
-            <label for="newReelTitle">Reel Title</label>
-            <input id="newReelTitle" type="text" placeholder="e.g. Bridal Kanchipuram Pallu Drape">
-          </div>
-
-          <div class="form-group">
-            <label for="newReelCaption">Caption / Style Note</label>
-            <input id="newReelCaption" type="text" placeholder="e.g. Handwoven temple gold zari catching evening light ✨">
-          </div>
-
-          <div class="form-group">
-            <label for="newReelProductSelect">Tagged Boutique Outfit</label>
-            <select id="newReelProductSelect"></select>
-          </div>
-
-          <div class="form-group">
-            <label for="newReelVideoUrl">Optional Hosted .mp4 Video URL</label>
-            <input id="newReelVideoUrl" type="text" placeholder="https://example.com/saree-drape.mp4">
-            <div style="margin-top:8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-              <label class="file-upload-btn" for="newReelVideoFile">Or Pick Local .mp4 Clip</label>
-              <input id="newReelVideoFile" type="file" accept="video/mp4,video/*" style="display:none;" onchange="handleReelVideoFile(event)">
-              <span id="newReelFileStatus" class="hint-text" style="margin:0;">Leave blank to use animated luxury weave showcase.</span>
-            </div>
-          </div>
-
-          <button type="button" class="primary-btn" style="width:100%;justify-content:center;" onclick="addNewReel()">
-            <span>+ Publish Lookbook Reel</span>
-          </button>
-
-          <div id="customReelsManageList" style="margin-top:12px;"></div>
-        </div>
-      </div>
-    </div>
-
     <div id="toast" class="toast"></div>
   </div>
 
   <script>
     const DEFAULT_CONFIG = {
-      whatsapp: "61400000000",
-      liveSchedule: "Saturday · 7:00 PM AEDT",
+      whatsapp: "",
+      liveSchedule: "Schedule to be announced",
       logoUrl: ""
     };
 
@@ -2472,7 +2287,7 @@
     let customReels = safeReadJson("gjvastra_custom_reels", []);
     if (!Array.isArray(customReels)) customReels = [];
 
-    let storeConfig = Object.assign({}, DEFAULT_CONFIG, safeReadJson("gjvastra_config", {}));
+    let storeConfig = { ...DEFAULT_CONFIG };
     let currentTheme = (function () {
       try { return localStorage.getItem("gjvastra_theme") || "light"; } catch (e) { return "light"; }
     })();
@@ -2503,7 +2318,7 @@
       return null;
     }
 
-    let customerSession = readStoredCustomerSession();
+    let customerSession = null;
 
     function persistCustomerSession(sessionObj) {
       customerSession = sessionObj;
@@ -2844,7 +2659,7 @@
       const items = getFilteredProducts();
       const productsEl = document.getElementById("products");
       const countLabel = document.getElementById("catalogCountLabel");
-      countLabel.textContent = `${items.length} ${items.length === 1 ? "Piece" : "Pieces"}`;
+      countLabel.textContent = `${items.length} ${items.length === 1 ? "Sample Piece" : "Sample Pieces"}`;
 
       if (!items.length) {
         productsEl.innerHTML = `
@@ -3117,7 +2932,7 @@
       liveReminded = !liveReminded;
       safeWriteJson("gjvastra_live_reminded", liveReminded);
       updateLiveReminderUI();
-      showToast(liveReminded ? "Reminder set for GJ VASTRA Live Stall 🔔" : "Reminder cleared");
+      showToast(liveReminded ? "Preference saved on this device only" : "Reminder cleared");
     }
 
     function updateLiveReminderUI() {
@@ -3126,10 +2941,10 @@
       if (schedEl) schedEl.textContent = storeConfig.liveSchedule || DEFAULT_CONFIG.liveSchedule;
       if (!btn) return;
       if (liveReminded) {
-        btn.textContent = "Reminder Set ✓";
+        btn.textContent = "Preference Saved ✓";
         btn.classList.add("reminded");
       } else {
-        btn.textContent = "Remind Me";
+        btn.textContent = "Save Reminder Preference";
         btn.classList.remove("reminded");
       }
     }
@@ -3246,7 +3061,7 @@
                   <div class="shop-look-price">$${linkedProduct.price} AUD · ${linkedProduct.colour}</div>
                 </div>
                 <div class="shop-look-actions">
-                  <button class="shop-look-btn" onclick="openProductDetail('${linkedProduct.id}')">Select Size &amp; Buy</button>
+                  <button class="shop-look-btn" onclick="openProductDetail('${linkedProduct.id}')">View Details</button>
                   <button class="shop-look-wa-btn" onclick="inquireReelOnWhatsApp('${reel.id}')">WhatsApp</button>
                 </div>
               </div>
@@ -3440,7 +3255,8 @@
     }
 
     function launchWhatsApp(message) {
-      const phone = storeConfig.whatsapp || "61400000000";
+      const phone = storeConfig.whatsapp;
+        if (!/^\d{10,15}$/.test(phone)) { showToast("WhatsApp ordering is not configured yet. Please contact the store directly."); return; }
       const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
       window.open(url, "_blank", "noopener,noreferrer");
     }
